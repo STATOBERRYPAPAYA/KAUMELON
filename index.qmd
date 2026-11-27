@@ -29,7 +29,7 @@ page-layout: full
 
 <div class="section-heading"><div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2 id="choose-heading">On the shelves now</h2></div><a href="bookshelfug.html">View all books →</a></div>
 
-<p>Explore statistics, R programming, and extension and professional skills. Discover more subjects as teachers share new resources.</p>
+<p>Explore statistics, regression, R programming, and extension and professional skills. Discover more subjects as teachers share new resources.</p>
 
 <div class="cover-shelf">
 
@@ -49,6 +49,8 @@ page-layout: full
 <span class="course-label">R Programming</span><h3>R Programming for Agricultural Data Analysis</h3><p class="book-usage" data-book-usage="r-agricultural-data">Loading usage…</p><span class="card-link">Tap to read →</span>
 
 </a>
+
+<a class="shelf-book" href="regression-textbook.html"><div class="book-badges"><span class="category-tag">Ag. Statistics</span><span class="new-badge" data-published="2026-11-27" hidden><span aria-hidden="true">✦</span> New</span></div><img src="images/UG/regression-cover.webp" alt="Regression Analysis book cover" width="640" height="853" loading="lazy"><span class="course-label">STAT 567 · STAT 521</span><h3>Regression Analysis</h3><p class="book-usage" data-book-usage="regression-analysis">Loading usage…</p><span class="card-link">Tap to read →</span></a>
 
 <a class="shelf-book" href="extn4101-textbook.html">
 <div class="book-badges"><span class="category-tag category-extension">Extension</span><span class="new-badge" data-published="2026-10-21" hidden><span aria-hidden="true">✦</span> New</span></div><img src="images/UG/extn4101-cover.webp" alt="Professional and Personal Skill Development book cover" width="640" height="1020" loading="lazy"><span class="course-label">EXTN 4101 (1+2)</span><h3>Professional and Personal Skill Development</h3><p class="book-usage" data-book-usage="professional-personal-skills">Loading usage…</p><span class="card-link">Tap to read →</span></a>

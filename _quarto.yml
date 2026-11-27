@@ -10,6 +10,7 @@ project:
     - extn4101-textbook.qmd
     - pgdaem-textbook.qmd
     - mds1202-textbook.qmd
+    - regression-textbook.qmd
     - stat-maash.qmd
     - student-guide.qmd
     - about.qmd
