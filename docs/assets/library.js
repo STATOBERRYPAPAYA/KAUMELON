@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
       book.hidden = !terms.every(term => (book.dataset.search + ' ' + book.textContent).toLowerCase().includes(term));
       if (!book.hidden) count++;
     });
+    document.querySelectorAll('.library-category').forEach(group => { group.hidden = ![...group.querySelectorAll('[data-search]')].some(book => !book.hidden); });
     document.querySelector('#book-count').textContent = `${count} ${count === 1 ? 'book' : 'books'} available`;
     document.querySelector('#no-books').hidden = count !== 0;
   });

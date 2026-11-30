@@ -11,6 +11,7 @@ project:
     - pgdaem-textbook.qmd
     - mds1202-textbook.qmd
     - regression-textbook.qmd
+    - iss-textbook.qmd
     - stat-maash.qmd
     - student-guide.qmd
     - about.qmd
@@ -71,7 +72,7 @@ website:
 format:
   html:
     theme: cosmo
-    css: assets/melon-22cd63ae0b9b.css
+    css: assets/melon-b12ec9ea4100.css
     toc: false
     number-sections: false
     lang: en
@@ -82,4 +83,5 @@ format:
 editor: source
 execute:
   freeze: auto
+
 

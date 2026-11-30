@@ -7,3 +7,4 @@ test('duplicate/out of order heartbeats cannot add time',()=>{let p=advance(null
 test('client cannot submit unbounded reading time',()=>{let p=advance(null,event,100000).state;assert.equal(advance(p,{...event,seq:1,seconds:10000},160000).seconds,63);assert.equal(advance(p,{...event,seq:1,seconds:10000},360000).seconds,90);});
 
 test('accepts the regression book tracker ID',()=>{assert.ok(validate({...event,book:'regression-analysis',page:'/simpleReg.html'}));});
+test('accepts ISS book tracker ID',()=>{assert.ok(validate({...event,book:'iss-solved-papers',page:'/ISS_Solved/index.html'}));});
